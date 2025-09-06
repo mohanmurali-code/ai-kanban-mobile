@@ -1,0 +1,12 @@
+﻿{
+  "expo": {
+    "name": "AI Kanban Mobile",
+    "slug": "ai-kanban-mobile",
+    "scheme": "aikanban",
+    "plugins": [
+      ["expo-notifications"],
+      ["expo-background-fetch"],
+      ["expo-sqlite"]
+    ]
+  }
+}
