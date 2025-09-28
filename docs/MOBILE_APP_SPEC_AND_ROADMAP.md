@@ -148,6 +148,7 @@ Phase 0: Foundations (1–2 weeks)
 - Monorepo setup: add `packages/core`, `packages/storage` (interfaces + web adapter), and `apps/mobile` (Expo init).
 - Web: add PWA scaffolding (manifest, SW), install prompts, icons/splash.
 - Mobile: skeleton tabs (Today, Calendar, Routines, Insights, Settings) and task list connected to shared core.
+  - Mobile now scaffolded with Expo Router tabs and placeholder screens.
 
 Phase 1: Calendar + Routines (2–3 weeks)
 - Agenda/day/week views with task assignment (web + native UI variants).
