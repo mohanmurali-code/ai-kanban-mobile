@@ -1,0 +1,44 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs
+*.log
+*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Expo/React Native
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+ios/Pods/
+ios/build/
+*.orig
+
+# TypeScript
+*.tsbuildinfo
+
+# Env
+.env*
+!.env.example
+
+# Misc
+coverage/
+.cxx/
+.gradle/
+.idea/
+.vscode/
+.sourcemaps/
